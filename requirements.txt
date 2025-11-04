@@ -1,0 +1,6 @@
+sqlalchemy
+pydantic
+rich
+questionary
+theHarvester
+aiosqlite
